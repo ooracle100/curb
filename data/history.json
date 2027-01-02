@@ -3454,5 +3454,41 @@
       "tx": "0xec24d1c1921550daf7dfd924ec65861e32b3738c65dbabdf1bbb88e1929f87b1",
       "payload_version": 1
     }
+  },
+  {
+    "date": "2027-01-02",
+    "fetched_at": "2027-01-02T13:08:31+00:00",
+    "asset": "USDT",
+    "reference_source": "https://open.er-api.com/v6/latest/USD",
+    "reference_asof": "Sat, 02 Jan 2027 00:02:31 +0000",
+    "markets": {
+      "NGN": {
+        "p2p": 1479.5,
+        "reference": 1388.6217,
+        "premium_pct": 6.54,
+        "depth": 10,
+        "source": "bybit"
+      },
+      "GHS": {
+        "p2p": 12.555,
+        "reference": 12.0411,
+        "premium_pct": 4.27,
+        "depth": 10,
+        "source": "bybit"
+      },
+      "KES": {
+        "p2p": 130.3,
+        "reference": 130.0681,
+        "premium_pct": 0.18,
+        "depth": 10,
+        "source": "bybit"
+      }
+    },
+    "attestation": {
+      "sha256": "b41f289f9edc0eefc6a9d82a6e391422448a7c14373c0f4174194458e9c621da",
+      "chain": "base",
+      "tx": "0x1bbcbe716884fb6074da0f7432041fe5c33672045fc5db09b7d058adb9b99e5e",
+      "payload_version": 1
+    }
   }
 ]
